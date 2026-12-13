@@ -63,6 +63,7 @@ const translations = {
         newsFeatured: "Destacada",
         newsReadMore: "Leer más",
         newsBack: "Volver a Actualidad",
+        newsArchiveButton: "Ver todas las noticias",
 
         /* AFA */
         afaKicker: "Nuestra asociación",
@@ -223,6 +224,7 @@ const translations = {
         newsFeatured: "Destacada",
         newsReadMore: "Llegir més",
         newsBack: "Tornar a Actualitat",
+        newsArchiveButton: "Vore totes les notícies",
 
         /* AFA */
         afaKicker: "La nostra associació",
