@@ -557,16 +557,22 @@ function renderExtraescolares() {
 
 
 
+
 /* =========================================================
    PDF DE EXTRAESCOLARES
 ========================================================= */
 
 function actualizarPDF() {
 
-    const pdf =
-        siteConfig.pdfs[idiomaActual] ||
-        siteConfig.pdfs.es;
+    const configuracion = window.extraescolaresConfig;
 
+    if (!configuracion || !configuracion.pdfs) {
+        return;
+    }
+
+    const pdf =
+        configuracion.pdfs[idiomaActual] ||
+        configuracion.pdfs.es;
 
     const viewer =
         document.getElementById("pdf-viewer");
@@ -574,17 +580,16 @@ function actualizarPDF() {
     const download =
         document.getElementById("pdf-download");
 
-
     if (viewer) {
         viewer.src = pdf;
     }
-
 
     if (download) {
         download.href = pdf;
     }
 
 }
+
 
 
 /* =========================================================
