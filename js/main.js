@@ -100,29 +100,7 @@ const translations = {
         extraPdfDownload:
             "Descargar PDF",
 
-        activityTeatro: "Teatro",
-        activityTeatroText:
-            "Actividad para desarrollar la expresión, creatividad y confianza.",
-
-        activityBaile: "Baile Moderno",
-        activityBaileText:
-            "Música, movimiento y diversión.",
-
-        activityGimnasia: "Gimnasia Rítmica",
-        activityGimnasiaText:
-            "Coordinación, movimiento y actividad física.",
-
-        activityMultideporte: "Multideporte",
-        activityMultideporteText:
-            "Diferentes deportes para aprender jugando.",
-
-        activityPelota: "Pelota Valenciana",
-        activityPelotaText:
-            "Descubre y practica un deporte tradicional de nuestra tierra.",
-
-        activityIngles: "Inglés Vivencial",
-        activityInglesText:
-            "Aprendizaje del inglés mediante actividades prácticas y dinámicas.",
+        
 
         /* Galería */
         galleryKicker: "Nuestro día a día",
@@ -283,29 +261,7 @@ const translations = {
         extraPdfDownload:
             "Descarregar PDF",
 
-        activityTeatro: "Teatre",
-        activityTeatroText:
-            "Activitat per desenvolupar l'expressió, la creativitat i la confiança.",
-
-        activityBaile: "Ball Modern",
-        activityBaileText:
-            "Música, moviment i diversió.",
-
-        activityGimnasia: "Gimnàstica Rítmica",
-        activityGimnasiaText:
-            "Coordinació, moviment i activitat física.",
-
-        activityMultideporte: "Multiesport",
-        activityMultideporteText:
-            "Diferents esports per aprendre jugant.",
-
-        activityPelota: "Pilota Valenciana",
-        activityPelotaText:
-            "Descobreix i practica un esport tradicional de la nostra terra.",
-
-        activityIngles: "Anglés Vivencial",
-        activityInglesText:
-            "Aprenentatge de l'anglés mitjançant activitats pràctiques i dinàmiques.",
+        
 
         /* Galería */
         galleryKicker: "El nostre dia a dia",
