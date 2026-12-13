@@ -484,6 +484,7 @@ function cambiarIdioma(idioma) {
     renderNoticias();
     renderEventos();
     renderGaleria();
+    renderExtraescolares();
 
 
     /* Estado del menú */
@@ -496,6 +497,64 @@ function cambiarIdioma(idioma) {
     localStorage.setItem("afaIdioma", idioma);
 
 }
+
+
+/* =========================================================
+   GENERAR RECUADROS DE EXTRAESCOLARES
+========================================================= */
+
+function renderExtraescolares() {
+
+    const contenedor =
+        document.querySelector(".activities-grid");
+
+    if (!contenedor || !Array.isArray(window.extraescolares)) {
+        return;
+    }
+
+    contenedor.innerHTML = window.extraescolares.map(actividad => {
+
+        const contenido =
+            actividad[idiomaActual] || actividad.es;
+
+        return `
+            <article class="card activity-card">
+
+                <div class="card-icon">
+                    ${escaparHTML(actividad.icono)}
+                </div>
+
+                <h3>
+                    ${escaparHTML(contenido.titulo)}
+                </h3>
+
+                <p>
+                    ${escaparHTML(contenido.texto)}
+                </p>
+
+            </article>
+        `;
+
+    }).join("");
+
+
+    /* Actualizar el curso */
+
+    const kicker =
+        document.querySelector('[data-i18n="extraKicker"]');
+
+    if (kicker && window.extraescolaresConfig) {
+
+        const prefijo =
+            idiomaActual === "val" ? "Curs" : "Curso";
+
+        kicker.textContent =
+            `${prefijo} ${window.extraescolaresConfig.curso}`;
+
+    }
+
+}
+
 
 
 /* =========================================================
