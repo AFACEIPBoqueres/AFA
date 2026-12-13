@@ -751,6 +751,7 @@ if (currentYear) {
 }
 
 
+
 /* =========================================================
    NOTICIAS
 ========================================================= */
@@ -759,6 +760,12 @@ function renderNoticias() {
 
     const container =
         document.getElementById("news-list");
+
+    const archivo =
+        document.getElementById("news-archive");
+
+    const botonArchivo =
+        document.getElementById("news-archive-button");
 
 
     if (!container) {
@@ -788,7 +795,7 @@ function renderNoticias() {
     );
 
 
-    /* Solo mostramos las 3 últimas en la portada */
+    /* Mostrar solo las 3 últimas en la portada */
 
     const noticiasPortada =
         lista.slice(0, 3);
@@ -814,25 +821,57 @@ function renderNoticias() {
             </div>
         `;
 
-        return;
+    } else {
+
+        noticiasPortada.forEach(noticia => {
+
+            const tarjeta =
+                crearTarjetaNoticia(
+                    noticia,
+                    textos
+                );
+
+            container.appendChild(tarjeta);
+
+        });
 
     }
 
 
-    noticiasPortada.forEach(noticia => {
+    /* Preparar el archivo con todas las noticias */
 
-        const tarjeta =
-            crearTarjetaNoticia(
-                noticia,
-                textos
-            );
+    if (archivo) {
+
+        archivo.innerHTML = "";
+
+        lista.forEach(noticia => {
+
+            const tarjeta =
+                crearTarjetaNoticia(
+                    noticia,
+                    textos
+                );
+
+            archivo.appendChild(tarjeta);
+
+        });
+
+        archivo.hidden = true;
+
+    }
 
 
-        container.appendChild(tarjeta);
+    /* Mostrar el botón solo si hay más de 3 noticias */
 
-    });
+    if (botonArchivo) {
+
+        botonArchivo.hidden =
+            lista.length <= 3;
+
+    }
 
 }
+
 
 
 /* =========================================================
